@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+* {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 500;
+  cursor: none;
+  /* transition: background-color 300ms ease,
+    color 300ms ease,
+    border-color 300ms ease,
+    fill 300ms ease,
+    stroke 300ms ease;
+     */
+} 
+
+@theme {
+  --color-primary: #5044e5;
+  --color-secondary: #4d8cea;
+}
