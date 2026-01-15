@@ -86,13 +86,13 @@ Follow the steps below to run the project locally.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/NerdSalad/Moder-Responsive-UI.git
+git clone https://github.com/NerdSalad/Modern-Responsive-UI.git
 ````
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd Moder-Responsive-UI
+cd Modern-Responsive-UI
 ```
 
 ### 3. Install dependencies
@@ -168,3 +168,4 @@ This project is open-source and available under the **MIT License**.
 **Krish**
 
 GitHub: [https://github.com/NerdSalad](https://github.com/NerdSalad)
+
