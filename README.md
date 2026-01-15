@@ -1,4 +1,7 @@
-# Modern-Responsive-UI
+# Modernix UI
+
+![Vercel](https://vercelbadge.vercel.app/api/NerdSalad/Modern-Responsive-UI)
+
 
 Modern-Responsive-UI is a modern, fully responsive frontend user interface built using **React**.  
 The project emphasizes clean design, smooth interactions, and adaptability across different screen sizes, following best practices of component-based architecture.
@@ -9,8 +12,16 @@ This repository can be used as a UI reference, a starter template for React proj
 
 ## 📌 Overview
 
-The goal of this project is to demonstrate how to build a responsive and visually modern UI using React and contemporary frontend tooling.  
+The goal of this project is to demonstrate how to build and deploy a responsive, visually modern UI using React and contemporary frontend tooling. 
 The application adapts seamlessly across devices and maintains a clean, scalable structure suitable for future enhancements.
+
+---
+
+## 🌐 Live Demo
+
+The project is deployed on Vercel and can be accessed here:
+
+👉 https://modernixui.vercel.app/
 
 ---
 
@@ -112,6 +123,18 @@ The application will be available at:
 ```
 http://localhost:5173
 ```
+---
+
+## 🚀 Deployment
+
+This project is deployed using **Vercel**.
+
+Deployment details:
+- Continuous deployment from the GitHub repository
+- Optimized build for React + Vite
+- Fast global delivery using Vercel CDN
+
+Any changes pushed to the main branch are automatically deployed.
 
 ---
 
@@ -168,4 +191,5 @@ This project is open-source and available under the **MIT License**.
 **Krish**
 
 GitHub: [https://github.com/NerdSalad](https://github.com/NerdSalad)
+
 
